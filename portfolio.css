@@ -1,0 +1,382 @@
+
+/* Header */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #000000, #000000);
+}
+html {
+  scroll-behavior: smooth;
+}
+header {
+  padding: 10px 50px;
+
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img{
+    width: 90px;
+    height: auto;
+}
+
+.logo{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-left: auto; /* كيدفعهم لليمين */
+}
+
+.nav-links a {
+  position: relative;
+  color: #ffe600;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  padding: 5px 0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background-color: #ffe600;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+/* Overlay */
+.nav-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  z-index: 900; 
+}
+
+.nav-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 50px 150px;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* Profile Image */
+.profile-image {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #ff4321, #ffe600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.profile-image img {
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Hero Text */
+.hero-text {
+  max-width: 600px;
+  color: #ffe600;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+
+}
+
+.hero-text h2 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.highlight {
+  color:#ffffff ;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  color:#ffffff;
+  line-height: 1.3;
+}
+
+/* Social Icons */
+.btn {
+  background: #ffe600;
+  border-color: #ffe600;
+  box-shadow: 0 0 10px #ffe600;
+  color: rgb(0, 0, 0);
+  border: 2px solid #ffe600;
+  border-radius: 40px;
+  padding: 10px 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .5s;
+}
+.btn:hover {
+  background: transparent;
+  color: #ffe600;
+  box-shadow: none;
+}
+.btn-sci {
+ display: flex;
+ align-items: center;
+ gap: 20px;
+ flex-wrap: wrap;
+}
+.btn-sci .sci a {
+   text-decoration: none;
+  display: inline-flex;
+  padding: 8px;
+  border: 2px solid #ffe600;
+  border-radius: 50%;
+  font-size: 20px;
+  color:#ffe600 ;
+  margin: 0 8px;
+  transition: 0.5s;
+}
+.btn-sci .sci a:hover {
+  background:#ffe600 ;
+  color: white;
+  box-shadow: 0 0 10px #ffe600;
+}
+/* Contact Section */
+.contact {
+  background: linear-gradient(135deg, #000000, #000000);
+}
+.section-title {
+  text-align: center;
+  font-size: 50px;
+  color: #ffe600;
+  margin-bottom: 40px;
+}
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+  color: #ffe600;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.contact-info i {
+  color: #ffe600;
+  margin-right: 10px;
+}
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 15px;
+  border: 2px solid #ffe600;
+  border-radius: 8px;
+  font-size: 16px;
+  resize: none;
+}
+.contact-form button {
+  align-self: flex-start;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 15px;
+}
+
+form label{
+    color: #fff;
+    font-size: 16px;
+}
+
+form input,
+form textarea{
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ffe600;
+    border-radius: 8px;
+    background: #111;
+    color: #fff;
+    outline: none;
+}
+
+form textarea{
+    height: 120px;
+    resize: none;
+}
+
+form button{
+    background: #ffe600;
+    color: #000;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-bottom: 50px;
+
+}
+
+form button:hover{
+    transform: scale(1.05);
+}
+/* Hamburger menu bars */
+.menu-toggle {
+  display: none; /* hidden on desktop */
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
+  cursor: pointer;
+  z-index: 1100; /* stay above nav */
+}
+
+.menu-toggle span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #ffe600;
+  border-radius: 2px;
+  transition: all 0.4s ease;
+}
+/* Animate bars into a cross */
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+/* Footer */
+.footer {
+  background: #ffe600;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: rgb(0, 0, 0);
+}
+.footer-sci {
+  margin-top: 15px;
+}
+.footer-sci a {
+  text-decoration: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 10px;
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  transition: 0.3s;
+}
+.footer-sci a:hover {
+  background: rgb(15, 10, 10);
+  color: #ffe600;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Mobile nav */
+@media (max-width: 1000px) {
+  .menu-toggle {
+    display: flex; /* show hamburger */
+  }
+.nav-links{
+    position: fixed;
+    top: 70px;
+    right: 20px;
+    background: #000;
+    display: none;
+    flex-direction: column;
+    padding: 20px;
+    z-index: 9999;
+}
+
+  .nav-links.active {
+    display: flex; /* show when toggled */
+  }
+}
+
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-form button {
+    align-self: stretch;
+    text-align: center;
+  }
+
+}
+
+
